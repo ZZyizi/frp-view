@@ -1,0 +1,63 @@
+# FRP 客户端配置示例
+# 详细文档: https://github.com/fatedier/frp
+
+# =====================================
+# 服务器配置
+# =====================================
+serverAddr = "your-server-ip-or-domain"  # FRP 服务器地址
+serverPort = 7000                         # FRP 服务器端口
+
+# =====================================
+# 代理配置示例
+# =====================================
+
+# 示例 1: TCP 代理（通用）
+[[proxies]]
+name = "tcp-example"           # 代理名称，必须唯一
+type = "tcp"                   # 代理类型
+localIP = "127.0.0.1"          # 本地服务 IP
+localPort = 8080               # 本地服务端口
+remotePort = 3000              # 服务器开放的端口
+
+# 示例 2: Web 服务（HTTP）
+# [[proxies]]
+# name = "web-service"
+# type = "tcp"
+# localIP = "127.0.0.1"
+# localPort = 80
+# remotePort = 8080
+
+# 示例 3: 远程桌面
+# [[proxies]]
+# name = "remote-desktop"
+# type = "tcp"
+# localIP = "127.0.0.1"
+# localPort = 3389
+# remotePort = 13389
+
+# 示例 4: SSH
+# [[proxies]]
+# name = "ssh"
+# type = "tcp"
+# localIP = "127.0.0.1"
+# localPort = 22
+# remotePort = 2222
+
+# 示例 5: MySQL 数据库
+# [[proxies]]
+# name = "mysql"
+# type = "tcp"
+# localIP = "127.0.0.1"
+# localPort = 3306
+# remotePort = 13306
+
+# =====================================
+# 支持的代理类型
+# =====================================
+# tcp   - TCP 协议（通用）
+# udp   - UDP 协议
+# http  - HTTP 协议
+# https - HTTPS 协议
+# stcp  - 安全 TCP
+# xtcp  - 点对点 TCP
+

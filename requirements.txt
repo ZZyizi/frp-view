@@ -1,0 +1,5 @@
+toml==0.10.2
+pyinstaller==6.11.0
+pystray>=0.19.4
+Pillow>=10.0.0
+
